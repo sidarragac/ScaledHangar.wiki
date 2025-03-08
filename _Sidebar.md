@@ -1,5 +1,5 @@
 ## Inicio
-* [**Home**](https://github.com/sidarragac/ScaledHangar/wiki)
+* [**Inicio**](https://github.com/sidarragac/ScaledHangar/wiki)
 
 ## Entregables
 ### Entregable 1
