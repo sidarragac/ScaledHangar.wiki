@@ -1,1 +1,0 @@
-© ScaledHangar 2025
