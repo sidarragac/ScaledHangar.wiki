@@ -23,7 +23,7 @@ Ofrecemos una interfaz fácil de entender y diferentes funcionalidades como filt
 Estas funcionalidades hacen de ScaledHangar una aplicación innovadora en el contexto del mercado de modelos a escala. Y en esto se basa nuestra propuesta de valor; buscamos que nuestros clientes tengan la mejor experiencia antes, durante y después de su compra, que puedan tener información de los modelos a escala fácil, rápido y de una manera interactiva.
 
 # 3. Diagrama de Clases
-TBD
+![DiagramaClases](https://github.com/user-attachments/assets/a56c1c46-ec57-4f53-b25a-914100928fab)
 
 # 4. Diagrama de Arquitectura
-![DiagramaArquitectura](https://github.com/user-attachments/assets/9233cf6e-229b-411a-b0e2-847969be08ad)
+![DiagramaArquitectura](https://github.com/user-attachments/assets/6d6b4dbc-ea30-4913-a06a-15ebfdf65155)
