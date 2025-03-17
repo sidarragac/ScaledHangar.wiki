@@ -21,4 +21,4 @@ TBD
 TBD
 
 # 4. Diagrama de Arquitectura
-TBD
+![DiagramaArquitectura](https://github.com/user-attachments/assets/9233cf6e-229b-411a-b0e2-847969be08ad)
