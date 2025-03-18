@@ -18,7 +18,7 @@
     ```
         ./vendor/bin/pint --dirty
     ```
-Esto analizará los archivos que tienen cambios sin enviar a la rama de GIT.
+    Esto analizará los archivos que tienen cambios sin enviar a la rama de GIT.
 
 ### Paso 5
 - Envie su commit normalmente.
