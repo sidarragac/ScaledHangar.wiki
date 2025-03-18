@@ -20,7 +20,7 @@ ScaledHangar es una página web diseñada para la venta de aviones y automóvile
 La aplicación está enfocada en un público general, pero aún más, en aquellos apasionados de los aviones y automóviles que buscan tener una mejor experiencia a la hora de conseguir sus modelos.
 Ofrecemos una interfaz fácil de entender y diferentes funcionalidades como filtros para que los usuarios puedan encontrar el modelo que mejor se adapte a su gusto, ver los productos más vendidos, interactuar con un chat que implementa inteligencia artificial para conocer más acerca de los productos e incluso, un generador de facturas para ver el detalle de las compras.
 
-Estas funcionalidades hacen de ScaledHangar una aplicación innovadora en el contexto del mercado de modelos a escala. Y en esto se basa nuestra propuesta de valor; buscamos que nuestros clientes tengan la mejor experiencia antes, durante y después de su compra, que puedan tener información de los modelos a escala fácil, rápido y de una manera interactiva.
+Estas funcionalidades hacen de ScaledHangar una aplicación innovadora en el contexto del mercado de modelos a escala. Y en esto se basa nuestra propuesta de valor; buscamos que nuestros clientes tengan una grata experiencia antes, durante y después de su compra, que puedan tener información de los modelos a escala fácil, rápido y de una manera interactiva.
 
 # 3. Diagrama de Clases
 ![DiagramaClases](https://github.com/user-attachments/assets/a56c1c46-ec57-4f53-b25a-914100928fab)
