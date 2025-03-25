@@ -26,4 +26,5 @@ Gracias a estas funcionalidades, ScaledHangar se posiciona como una plataforma i
 
 
 # 4. Diagrama de Arquitectura
-![DiagramaArquitectura](https://github.com/user-attachments/assets/6d6b4dbc-ea30-4913-a06a-15ebfdf65155)
+![DiagramaArquitectura-V2](https://github.com/user-attachments/assets/5c9e1add-612e-4cb1-b234-35aa43f7c7e1)
+
