@@ -22,7 +22,7 @@ La aplicación está dirigida a un público general, pero especialmente a colecc
 Gracias a estas funcionalidades, ScaledHangar se posiciona como una plataforma innovadora en el mercado de modelos a escala, brindando una experiencia de compra fácil, rápida y adaptada a las necesidades de cada usuario.
 
 # 3. Diagrama de Clases
-![DiagramaClases](https://github.com/user-attachments/assets/d0d01d96-b484-4f78-9d70-7aaf3e6b8ab1)
+![DiagramaClases-V5](https://github.com/user-attachments/assets/aa805861-7436-455b-ad37-17ffeb28a17b)
 
 
 # 4. Diagrama de Arquitectura
