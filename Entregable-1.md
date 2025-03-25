@@ -15,12 +15,11 @@ Se diseñaron 2 tipos de logo para usar en diferentes situaciones según sea req
 <img src="https://github.com/user-attachments/assets/354a4d08-46dc-4797-84fe-2a101126c02f" alt="ScaledHangar-Isotipo" width="200"/>
 
 # 2. Modelo Verbal
-ScaledHangar es una página web diseñada para la venta de aviones y automóviles a escala. Su propósito es mejorar el proceso de venta de modelos, con la asistencia de un chat que integra inteligencia a artificial, logrando que los usuarios tengan acceso a más información respecto a los modelos que desean adquirir y de esta forma, hagan sus compras de manera informada.
+ScaledHangar es una plataforma web diseñada para la venta de aviones y automóviles a escala. Su propósito es optimizar el proceso de compra y venta de modelos, ofreciendo a los usuarios una experiencia intuitiva y eficiente.
 
-La aplicación está enfocada en un público general, pero aún más, en aquellos apasionados de los aviones y automóviles que buscan tener una mejor experiencia a la hora de conseguir sus modelos.
-Ofrecemos una interfaz fácil de entender y diferentes funcionalidades como filtros para que los usuarios puedan encontrar el modelo que mejor se adapte a su gusto, ver los productos más vendidos, interactuar con un chat que implementa inteligencia artificial para conocer más acerca de los productos e incluso, un generador de facturas para ver el detalle de las compras.
+La aplicación está dirigida a un público general, pero especialmente a coleccionistas y entusiastas de los vehículos a escala que buscan encontrar modelos específicos con facilidad. Para ello, cuenta con una interfaz amigable y filtros avanzados que permiten ordenar los productos por popularidad, seleccionar un rango de precios, elegir entre distintas categorías y buscar modelos de marcas específicas.
 
-Estas funcionalidades hacen de ScaledHangar una aplicación innovadora en el contexto del mercado de modelos a escala. Y en esto se basa nuestra propuesta de valor; buscamos que nuestros clientes tengan una grata experiencia antes, durante y después de su compra, que puedan tener información de los modelos a escala fácil, rápido y de una manera interactiva.
+Gracias a estas funcionalidades, ScaledHangar se posiciona como una plataforma innovadora en el mercado de modelos a escala, brindando una experiencia de compra fácil, rápida y adaptada a las necesidades de cada usuario.
 
 # 3. Diagrama de Clases
 ![DiagramaClases](https://github.com/user-attachments/assets/d0d01d96-b484-4f78-9d70-7aaf3e6b8ab1)
