@@ -1,6 +1,6 @@
 # Bienvenido a ScaledHangar!
 ## Acerca:
-TBD
+ScaledHangar es una plataforma web para la compra y venta de aviones y automóviles a escala, enfocada en coleccionistas y entusiastas. Ofrece una experiencia intuitiva con filtros avanzados para buscar modelos por popularidad, precio, categoría y marca. Su objetivo es optimizar el proceso de compra y destacarse como una opción innovadora en el mercado.
 
 ## Conócenos:
 ScaledHangar está siendo desarrollado por:
