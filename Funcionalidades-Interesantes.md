@@ -8,6 +8,7 @@ Este filtro permite a los usuarios ordenar los productos según la cantidad de u
 * Archivo: app/Http/Controllers/ProductController.php
 
 * Línea de implementación: A partir de la línea 16.
+
 ![image](https://github.com/user-attachments/assets/5a2c7b5e-3952-4e73-97bb-7f2b3608e04c)
 
 
@@ -17,6 +18,7 @@ Con esta opción, los usuarios pueden ordenar los productos de menor a mayor pre
 * Archivo: app/Http/Controllers/ProductController.php
 
 * Línea de implementación: A partir de la línea 20.
+
 ![image](https://github.com/user-attachments/assets/692b231e-6da2-4461-a5cd-ac61ef0ab6f8)
 
 ## 3. Filtrar por categoría:
@@ -25,6 +27,7 @@ Este filtro permite seleccionar modelos según su categoría, mostrando únicame
 * Archivo: app/Http/Controllers/ProductController.php
 
 * Línea de implementación: A partir de la línea 24.
+
 ![image](https://github.com/user-attachments/assets/b202f881-7e01-4f29-9fa3-c15945c4a083)
 
 ## 4. Filtrar por marca:
@@ -33,6 +36,7 @@ Los usuarios pueden filtrar los productos según la marca del modelo a escala, f
 * Archivo: app/Http/Controllers/ProductController.php
 
 * Línea de implementación: A partir de la línea 28.
+
 ![image](https://github.com/user-attachments/assets/df4c519b-45a5-4f38-8d58-753be7e3c7ce)
 
 Estos filtros mejoran significativamente la experiencia de compra, permitiendo que los usuarios encuentren rápidamente los modelos que desean.
