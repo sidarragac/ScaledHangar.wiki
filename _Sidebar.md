@@ -8,3 +8,6 @@
 * [**Reglas de Programación**](https://github.com/sidarragac/ScaledHangar/wiki/Reglas-de-Programaci%C3%B3n)
 * [**Funcionalidades interesantes**](https://github.com/sidarragac/ScaledHangar/wiki/Funcionalidades-Interesantes)
 * [**Secciones claves**](https://github.com/sidarragac/ScaledHangar/wiki/Secciones-Claves)
+
+### Entregable 2
+* [**Entregable 2**](https://github.com/sidarragac/ScaledHangar/wiki/Entregable-2)
