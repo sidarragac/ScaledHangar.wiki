@@ -1,24 +1,17 @@
-## Paso a paso para ejecutar LARAVEL PINT previo a un "commit":
+# Laravel Pint
 
+**Laravel Pint** es una herramienta de **formateo automático de código** para proyectos Laravel, basada en PHP-CS-Fixer. Ayuda a mantener un estilo de código limpio y consistente.
+
+## Paso a paso para ejecutar Laravel Pint antes de un *commit*
+
+### Requisitos
+- Debe tener instalado **Composer**, ya que Laravel Pint se instala como dependencia del proyecto.
+- En este proyecto, **es obligatorio ejecutar Laravel Pint antes de realizar cada `commit`**.
 
 ### Paso 1
-- En caso de no tener instalado LARAVEL PINT, ejecute en la terminal el siguiente comando:
-    ```
-        composer require laravel/pint --dev
-    ```
+- Abra la terminal y ubíquese en la carpeta raíz del proyecto.
 
 ### Paso 2
-- Escriba el código necesario y verifique el correcto funcionamiento de todas las funcionalidades que se han desarrollado.
-
-### Paso 3
-- Abra la terminal y ubiquese en la carpeta raíz del proyecto.
-
-### Paso 4
 - Ejecute el siguiente comando:
-    ```
-        ./vendor/bin/pint --dirty
-    ```
-    Esto analizará los archivos que tienen cambios sin enviar a la rama de GIT.
-
-### Paso 5
-- Envie su commit normalmente.
+  ```bash
+  ./vendor/bin/pint
