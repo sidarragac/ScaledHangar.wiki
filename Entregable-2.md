@@ -7,4 +7,4 @@
 
 
 # 2. Diagrama de Arquitectura
-![DiagramaArquitectura-V3](https://github.com/user-attachments/assets/c91a8a76-4d3d-4e57-aee7-47191202075d)
+![DiagramaArquitectura-V4](https://github.com/user-attachments/assets/b3844188-fd04-4a4b-baa1-17576cfc38f6)
